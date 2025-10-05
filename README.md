@@ -414,3 +414,4 @@ To github.com:ifireiceya/MyFirstRepo.git
 
 Репозиторий хранится в `ifireice/git` , а изменения у нас делает пользователь `ifireiceya`
 
+# Изменения добавлены
